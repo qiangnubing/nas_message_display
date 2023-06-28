@@ -57,11 +57,11 @@
 
 **ESP32程序：**
 
-ESP32嵌入式程序......
+ESP32程序使用Arduino IDE编写，其中用到的第三方库有：TFT_eSPI(用于驱动液晶屏)、Arduino_SNMP_Manager(用于SNMP通信)。
 
 **设参软件程序：**
 
-设参软件......
+设参软件程序使用Pycharm IDE编写，其中用到的第三方库有：pyserial(用于串口通信)。
 
 ### 使用说明
 

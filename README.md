@@ -1,5 +1,7 @@
 # NAS信息显示屏
 
+![输入图片说明](4.Images/%E4%B8%BB%E5%9B%BE.png)
+
 观看该项目可点击视频：www.xxxxxx.com
 
 ### 项目介绍

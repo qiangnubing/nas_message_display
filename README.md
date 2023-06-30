@@ -2,7 +2,7 @@
 
 ![输入图片说明](4.Images/%E4%B8%BB%E5%9B%BE.png)
 
-观看该项目可点击视频：www.xxxxxx.com
+观看该项目可点击视频：[https://www.bilibili.com/video/BV1SX4y1n7Np/?share_source=copy_web&vd_source=436a7bd0a2f61a2fa3f365a3d6b4dbe8](https://www.bilibili.com/video/BV1SX4y1n7Np/?share_source=copy_web&vd_source=436a7bd0a2f61a2fa3f365a3d6b4dbe8)
 
 ### 项目介绍
 
@@ -10,7 +10,7 @@
 
 **主要特性：**
 
-1. 采用IPS广视角屏幕，侧向观看不会偏色。
+1. 采用1.8寸IPS广视角屏幕，侧向观看不会偏色。
 2. 设备通过WIFI链接网络，使用SNMP网络协议采集NAS上的运行信息。
 3. 设备和NAS只需在同一网络下即可，中间不需要任何硬件导线相连，可灵活摆放。
 4. 配有设参软件，方便对WIFI参数和SNMP协议相关参数进行修改。

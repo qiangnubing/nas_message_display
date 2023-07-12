@@ -98,7 +98,7 @@ ESP32程序使用Arduino IDE编写，其中用到的第三方库有：TFT_eSPI(�
 
 3. 主界面2：实时显示NAS相关信息。
 
-[输入图片说明](4.Images/%E7%95%8C%E9%9D%A2-%E4%B8%BB.png)
+![输入图片说明](4.Images/%E7%95%8C%E9%9D%A2-%E4%B8%BB2.png)
 
 
 **参数设置：**

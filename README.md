@@ -32,7 +32,7 @@
 
 **液晶屏：**
 
-屏幕为1.8寸彩色点阵液晶，控制器为ST7735S，分辨率为160*128。
+屏幕为1.8寸IPS彩色点阵液晶，控制器为ST7735S，分辨率为160*128。
 
 屏幕尺寸：
 
@@ -42,7 +42,9 @@
 
 ![输入图片说明](4.Images/%E6%B6%B2%E6%99%B6%E5%B1%8F3.png)
 
-购买链接：[https://item.taobao.com/item.htm?spm=a1z09.2.0.0.20662e8dIoMZwr&id=38700834266&_u](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.20662e8dIoMZwr&id=38700834266&_u)
+购买链接：IPS插接款
+
+[https://item.taobao.com/item.htm?spm=a1z09.2.0.0.20662e8dIoMZwr&id=38700834266&_u](https://item.taobao.com/item.htm?spm=a1z09.2.0.0.20662e8dIoMZwr&id=38700834266&_u)
 
 **3D打印外壳：**
 

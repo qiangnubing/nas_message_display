@@ -162,6 +162,8 @@ ESP32程序使用Arduino IDE编写，其中用到的第三方库有：TFT_eSPI(�
 
 软件可以运行SNMP协议并读取数据，支持自定义OID参数。如不清楚自己NAS的OID参数，可用这个软件先运行读取下对应的OID数据，检查OID参数与自己的NAS是否兼容。
 
+软件下载地址：https://ireasoning.com/mibbrowser.shtml
+
 **设备默认OID参数：**
 
 系统时间：.1.3.6.1.2.1.25.1.2.0

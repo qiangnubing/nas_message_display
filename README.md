@@ -1,3 +1,5 @@
+[English](README_EN.md) | **简体中文**
+
 # NAS信息显示屏
 
 ![输入图片说明](4.Images/%E4%B8%BB%E5%9B%BE.png)
